@@ -18,13 +18,7 @@ https://github.com/user-attachments/assets/a01d0a69-f977-48ca-b723-f7415ed091f5
 
 *Figure 1: Main application interface.*
 
-<img width="1000" height="600" alt="interface" src="https://github.com/user-attachments/assets/a1dd0aa8-67dc-4fde-b674-d4d7362478f2" />
-
-*Figure 2: Example of an edited image.*
-<img width="1000" height="600" alt="result" src="https://github.com/user-attachments/assets/1f3646c8-dc1e-4622-98c0-efec659f8f9b" />
-
-
-*Instructions: Capture screenshots of your working application, drag and drop the images and the link will be generated automatically.*
+![Initial Frame](assets/projectss_initial_frame)
 
 ## Features
 
