@@ -1,4 +1,4 @@
-# CISC-102-Project-Dinner-Party-
+# CISC-121-Project-Dinner-Party
 
 **CISC-121 | Queen's University**
 
