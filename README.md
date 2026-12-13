@@ -4,9 +4,7 @@
 
 ## 🎬 Demo Video
 
-[Watch the Project Demonstration](assets/YOUR_VIDEO_LINK)
-
-*Instructions: Replace the link above with your own 30–120 second demonstration video. Show your application in action and explain its main features. You can also upload your video directly by dragging and dropping it into the GitHub README editor.*
+[Watch the Project Demonstration](https://drive.google.com/file/d/1sOVDnUCs_TZ_w-or01D5pfj0k5vCJ7vh/view?usp=drive_link)
 
 ## Project Description
 
