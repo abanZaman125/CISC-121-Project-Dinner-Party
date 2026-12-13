@@ -115,11 +115,11 @@ python gui.py
 * Organization between logic and GUI
 * First Python GUI, learning Tkinter for the first time - and making a project my dad was proud of, too.
 * Learning a lot of new concepts in one project
-* Clear plan which helped me work on the project w/o too many issues
-![img1](https://drive.google.com/file/d/1P3zc4JW5DkklKd7LwrGV--jr4xJARHC1/view?usp=sharing)
-![img2](https://drive.google.com/file/d/1U3ZHGJFn3L12E5FBlI2cQMeoU87o0xBV/view?usp=sharing)
-![img3](https://drive.google.com/file/d/1YjUzDv49CATuN4cLcfxQqeorZb48Fg7M/view?usp=sharing)
-![img4](https://drive.google.com/file/d/1jpdy--fKyR58daiSAsqrwYj7ttHiJjNC/view?usp=sharing)
+* Clear plan which helped me work on the project w/o too many issues:
+[UI Plan](https://drive.google.com/file/d/1P3zc4JW5DkklKd7LwrGV--jr4xJARHC1/view?usp=sharing)
+[Initial Code Plan](https://drive.google.com/file/d/1U3ZHGJFn3L12E5FBlI2cQMeoU87o0xBV/view?usp=sharing)
+[Backtrack Pseudocode](https://drive.google.com/file/d/1YjUzDv49CATuN4cLcfxQqeorZb48Fg7M/view?usp=sharing)
+[Tracing/Initial Ideas](https://drive.google.com/file/d/1jpdy--fKyR58daiSAsqrwYj7ttHiJjNC/view?usp=sharing)
 
 **Aban Zaman**
 
