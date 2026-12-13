@@ -116,10 +116,10 @@ python gui.py
 * First Python GUI, learning Tkinter for the first time - and making a project my dad was proud of, too.
 * Learning a lot of new concepts in one project
 * Clear plan which helped me work on the project w/o too many issues
-[img1](https://drive.google.com/open?id=1P3zc4JW5DkklKd7LwrGV--jr4xJARHC1&usp=drive_copy)
-[img2](https://drive.google.com/open?id=1U3ZHGJFn3L12E5FBlI2cQMeoU87o0xBV&usp=drive_copy)
-[img3](https://drive.google.com/open?id=1jpdy--fKyR58daiSAsqrwYj7ttHiJjNC&usp=drive_copy)
-[img4](https://drive.google.com/open?id=1YjUzDv49CATuN4cLcfxQqeorZb48Fg7M&usp=drive_copy)
+![img1](https://drive.google.com/open?id=1P3zc4JW5DkklKd7LwrGV--jr4xJARHC1&usp=drive_copy)
+![img2](https://drive.google.com/open?id=1U3ZHGJFn3L12E5FBlI2cQMeoU87o0xBV&usp=drive_copy)
+![img3](https://drive.google.com/open?id=1jpdy--fKyR58daiSAsqrwYj7ttHiJjNC&usp=drive_copy)
+![img4](https://drive.google.com/open?id=1YjUzDv49CATuN4cLcfxQqeorZb48Fg7M&usp=drive_copy)
 
 **Aban Zaman**
 
