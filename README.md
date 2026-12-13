@@ -134,5 +134,4 @@ CISC-121 | Queen's University
 * [TkDocs: Canvas](https://tkdocs.com/tutorial/canvas.html) — drawing the table 
 * [How to Disable an Entry Widget in Tkinter?](https://www.geeksforgeeks.org/python/how-to-disable-an-entry-widget-in-tkinter) - disabling elements
 * [Educative: How to disable an Entry widget in Tkinter](https://www.educative.io/answers/how-to-disable-an-entry-widget-in-tkinter) — locking inputs after submitting with `state="disabled"`
-* [Python Tutor](https://pythontutor.com/) — tracing variables and recursive calls step by step
-* Claude (Anthropic) — AI assistant used for planning the project, explaining concepts and debugging (did not generate any code for me)
+* Claude (Anthropic) — AI assistant used for planning the project, explaining concepts and debugging (did not generate any code for the project)
