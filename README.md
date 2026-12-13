@@ -67,8 +67,8 @@
 
 ### Step 1: Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/CISC-102-Project-Dinner-Party-.git](https://github.com/abanZaman125/CISC-102-Project-Dinner-Party-.git
-cd CISC-102-Project-Dinner-Party-.git
+git clone https://github.com/abanZaman125/CISC-121-Project-Dinner-Party.git
+cd CISC-121-Project-Dinner-Party.git
 
 ### Step 2: Run the application
 
@@ -84,36 +84,28 @@ python gui.py
 
 ## Lessons Learned
 
-* Backtracking = choose, explore, un-choose (`append`, recursive call, `pop`)
-* Recording every step into a list and replaying it, instead of trying to pause the recursion
-* List of dictionaries (one per step) keeps the order; a dictionary keyed by name would lose it
+* Recording every step into a list and replaying it - instead of trying to pause the recursion - using dictionaries
+* Using a list of dictionaries and looping through it
+* Returning multiple values by an implicit tuple
 * Saving `table.copy()`: lists are mutable, so without copying every step showed the same table
-* Returning `True`/`False` to stop at the first solution vs. the class template, which finds all of them
+* Returning `True`/`False` to stop at the first solution vs. the template on the OnQ slides which would return all solutions
 * `pass` vs `continue` inside a loop
-* Round table: the last seat also has to be checked against seat 1
-* Tkinter / event-driven GUIs: no `while` loops, each button runs a function once (similar to Java Swing)
-* `global`, returning multiple values, `if __name__ == "__main__"`
-* Separating logic and GUI into different files
-* Validation functions that return error messages instead of printing them, so the GUI can display them
-* Testing: unit tests with `assert`, boundary tests (0 grudges, max guests, max grudges), negative tests (blank/duplicate names, self-grudges), and a hand-traced example to check the step count
-* Bugs found and fixed: unpacking `[]` into three variables, case-sensitive duplicate check, `.add()` on a list, a `print` after `return` that never ran, the guest loop asking for a 6th guest
-* Steps grow quickly: going from 5 to 6 guests takes the worst case from 55 to 220 steps
-* Used Git/GitHub commits for the first time
+* Checking last seat also has to be checked against seat 1, too
+* Tkinter / event listeners: each button runs a function once (similar to Java Swing which I like)
+* `global` and keeping test code in `if __name__ == "__main__"`
+* Using boundary tests (0 grudges, max guests, max grudges), negative tests (blank/duplicate names, self-grudges), and writing an example party-run myself to understand how the backtracker will work
 
 ## Opportunities
 
+* Using custom Tkinter or another library to allow the UI not to look like it's a website from the 2000s
 * Reset button to start a new party without restarting
-* Auto-play with a speed slider
-* More guests, with a "skip to end" button for long searches
-* Colours: highlight clashes in red, popped guests in another colour
-* Show the call stack / decision tree beside the table
-* "Beat the algorithm" mode where the user seats guests by hand first
-* Smarter order (seat the most-hated guest first) and compare step counts
-* Find all possible seatings, not just the first
+* Auto-play button
+* Allowing more guests with a "skip to end" button for long searches
+* Adding animations of guests leaving, seats of grudge-d guests becoming a certain colour, etc.
+* Show the call stack / decision tree beside the table: would help visualize the chain of calls better
 * Remove guests or grudges after adding them
-* Warn early about parties that can't work (e.g. someone hating 3 of 4 guests)
+* Warn early about parties that can't work/don't have solution (e.g. 3-guest party with one of them having 2 grudges)
 * Click guests to create grudges instead of typing
-* Deploy online
 
 ## Wins
 
@@ -121,8 +113,8 @@ python gui.py
 * Replaying the solution with Back/Next
 * Detecting and explaining impossible parties
 * Input validation that catches bad input without crashing
-* Clean split between logic and GUI
-* First Python GUI, using what I knew from Java Swing
+* Organization between logic and GUI
+* First Python GUI, learning Tkinter for the first time - and making a project my dad was proud of, too.
 * Learning a lot of new concepts in one project
 
 **Aban Zaman**
@@ -131,18 +123,16 @@ CISC-121 | Queen's University
 
 ## Acknowledgements
 
-* [Bro Code: Python Tkinter Full Course for free](https://www.youtube.com/watch?v=TuLxsvK4svQ) — learning Tkinter windows, frames, labels, entries, buttons and the canvas
+* [Bro Code: Python Tkinter Full Course for free](https://www.youtube.com/watch?v=TuLxsvK4svQ) — learning Tkinter windows, frames, labels, entries, etc.
 * [freeCodeCamp: Python Returns Multiple Values](https://www.freecodecamp.org/news/python-returns-multiple-values-how-to-return-a-tuple-list-dictionary/) — returning the final table and the list of steps from `solveParty`
 * [Python Documentation: `__main__` — Top-level code environment](https://docs.python.org/3/library/__main__.html) — using `if __name__ == "__main__":` so the logic file doesn't run when imported
-* [W3Schools: Python Global Keyword](https://www.w3schools.com/python/gloss_python_global_keyword.asp) — changing `currentStep` and `actionsList` inside functions
+* [W3Schools: Python Global Keyword](https://www.w3schools.com/python/gloss_python_global_keyword.asp) — changing `currentStep` and `actionsList`
 
 ### Other References
 
 * [Python Documentation: tkinter](https://docs.python.org/3/library/tkinter.html) — official Tkinter reference
-* [TkDocs: Canvas](https://tkdocs.com/tutorial/canvas.html) — drawing the table and placing names with `create_rectangle` and `create_text`
-* [TkDocs: The Grid Geometry Manager](https://tkdocs.com/tutorial/grid.html) — laying out the panels with `grid` and `pack`
+* [TkDocs: Canvas](https://tkdocs.com/tutorial/canvas.html) — drawing the table 
+* [How to Disable an Entry Widget in Tkinter?](https://www.geeksforgeeks.org/python/how-to-disable-an-entry-widget-in-tkinter) - disabling elements
 * [Educative: How to disable an Entry widget in Tkinter](https://www.educative.io/answers/how-to-disable-an-entry-widget-in-tkinter) — locking inputs after submitting with `state="disabled"`
-* [GeeksforGeeks: Backtracking Algorithms](https://www.geeksforgeeks.org/backtracking-algorithms/) — background on how backtracking works
 * [Python Tutor](https://pythontutor.com/) — tracing variables and recursive calls step by step
-* CISC-121 course materials — backtracking (N-Queens) lectures, the backtracking pseudocode template, and the Testing and Documentation lecture
-* Claude (Anthropic) — AI assistant used for planning the project, explaining concepts, debugging, and generating parts of the GUI code
+* Claude (Anthropic) — AI assistant used for planning the project, explaining concepts and debugging (did not generate any code for me)
