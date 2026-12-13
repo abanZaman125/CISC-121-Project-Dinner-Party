@@ -67,7 +67,7 @@
 
 ### Step 1: Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/CISC-102-Project-Dinner-Party-.git
+git clone https://github.com/YOUR_USERNAME/CISC-102-Project-Dinner-Party-.git](https://github.com/abanZaman125/CISC-102-Project-Dinner-Party-.git
 cd CISC-102-Project-Dinner-Party-.git
 
 ### Step 2: Run the application
