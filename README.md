@@ -4,7 +4,7 @@
 
 ## 🎬 Demo Video
 
-[Watch the Project Demonstration](https://drive.google.com/file/d/1sOVDnUCs_TZ_w-or01D5pfj0k5vCJ7vh/view?usp=drive_link)
+[Watch the Project Demonstration](https://drive.google.com/file/d/1be6NoJffp5WlS6le09BymgaCT8Yfrate/view?usp=sharing))
 
 ## Project Description
 
@@ -66,6 +66,7 @@
 ### Step 1: Clone the repository
 
 git clone https://github.com/abanZaman125/CISC-121-Project-Dinner-Party.git
+
 cd CISC-121-Project-Dinner-Party.git
 
 ### Step 2: Run the application
